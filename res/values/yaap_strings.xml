@@ -992,4 +992,8 @@
     <string name="edge_light_color_white">White</string>
     <string name="edge_light_thickness_title">Thickness</string>
     <string name="edge_light_speed_title">Speed</string>
+
+    <!-- Per-app data restrictions -->
+    <string name="data_usage_app_restrict_all">Allow network access</string>
+    <string name="data_usage_app_restrict_all_summary">Enable network usage</string>
 </resources>
