@@ -1030,4 +1030,6 @@
     <string name="dynamic_island_live_updates_summary">Show apps\' Live Updates, like sports scores, rides and navigation, in the island instead of a status bar chip</string>
     <string name="dynamic_island_lyrics_title">Show lyrics</string>
     <string name="dynamic_island_lyrics_summary">Show lyrics for supported apps in a card below the music card in the island</string>
+    <!-- Max refresh rate -->
+    <string name="max_refresh_rate_title">Peak refresh rate</string>
 </resources>
