@@ -39,6 +39,19 @@
         android:summary="@string/camera_mic_indicator_summary"
         android:defaultValue="true" />
 
+    <!-- Notification icons -->
+    <com.yasp.settings.preferences.SystemSettingSwitchPreference
+        android:key="statusbar_colored_icons"
+        android:title="@string/statusbar_colored_icons_title"
+        android:summary="@string/statusbar_colored_icons_summary"
+        android:defaultValue="false" />
+
+    <com.yasp.settings.preferences.SystemSettingSwitchPreference
+        android:key="statusbar_notif_count"
+        android:title="@string/statusbar_notif_count_title"
+        android:summary="@string/statusbar_notif_count_summary"
+        android:defaultValue="false" />
+
     <!-- SystemUI tuner -->
     <Preference
         android:key="statusbar_tuner"
