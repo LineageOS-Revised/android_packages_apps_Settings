@@ -169,6 +169,11 @@
             android:summaryOn="@string/lockscreen_weather_click_updates_summary_on"
             android:summaryOff="@string/lockscreen_weather_click_updates_summary_off" />
 
+        <Preference
+            android:key="lockscreen_media_art_settings"
+            android:title="@string/lockscreen_media_art_title"
+            android:summary="@string/lockscreen_media_art_summary"
+            android:fragment="com.android.settings.display.LockscreenMediaArtSettingsFragment" />
     </PreferenceCategory>
 
     <PreferenceCategory
