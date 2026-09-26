@@ -57,4 +57,11 @@
 
     <!-- Whether Settings should open a separate camera preview during face enrollment -->
     <bool name="config_face_enroll_hal_owns_camera">false</bool>
+
+    <!-- Whether the device supports bypass charging through the OPlus PLC node.
+         Device overlays can enable this for supported hardware. -->
+    <bool name="config_bypassChargeSupported">false</bool>
+
+    <!-- sysfs node used to control bypass charging. -->
+    <string name="config_bypassChargeSysfsPath" translatable="false">/sys/class/oplus_chg/common/plc</string>
 </resources>

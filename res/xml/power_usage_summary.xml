@@ -72,6 +72,14 @@
             android:title="@string/battery_info"
             android:fragment="com.android.settings.deviceinfo.batteryinfo.BatteryInfoFragment"
             settings:keywords="@string/keywords_battery_info"/>
+
+        <!-- Bypass charging -->
+        <SwitchPreferenceCompat
+            android:key="bypass_charge"
+            android:title="@string/bypass_charge_title"
+            android:summary="@string/bypass_charge_summary_off"
+            settings:controller="com.android.settings.fuelgauge.bypasscharge.BypassChargePreferenceController"
+            settings:keywords="@string/keywords_bypass_charge" />
     </com.android.settingslib.widget.UntitledPreferenceCategory>
 
     <com.android.settingslib.widget.UntitledPreferenceCategory
