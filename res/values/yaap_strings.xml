@@ -870,4 +870,12 @@
     <string name="statusbar_colored_icons_summary">Use proper app icons for notification icons in statusbar</string>
     <string name="statusbar_notif_count_title">Show notification count</string>
     <string name="statusbar_notif_count_summary">Display the number of pending notifications</string>
+
+    <!-- Per-app refresh rate -->
+    <string name="per_app_refresh_rate_title">Per-app refresh rate</string>
+    <string name="per_app_refresh_rate_summary">Set a refresh rate for each app</string>
+    <string name="per_app_refresh_rate_apps_title">Apps</string>
+    <string name="per_app_refresh_rate_default">Default</string>
+    <string name="per_app_refresh_rate_search_hint">Search apps</string>
+    <string name="keywords_per_app_refresh_rate">per app refresh rate, frame rate, smoothness, hertz, hz</string>
 </resources>
