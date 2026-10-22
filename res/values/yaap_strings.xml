@@ -962,4 +962,11 @@
     <string name="screenshot_clipboard_copy_only">Copy to clipboard only</string>
     <string name="hide_status_bar_in_screenshot_title">Hide status bar in screenshots</string>
     <string name="hide_status_bar_in_screenshot_summary">Hide status bar content from full screenshots</string>
+
+    <!-- Status bar - Padding -->
+    <string name="status_bar_padding_title">Padding (dp)</string>
+    <string name="status_bar_padding_left_title">Left</string>
+    <string name="status_bar_padding_right_title">Right</string>
+    <string name="status_bar_padding_top_title">Top</string>
+    <string name="status_bar_padding_reset_title">Reset to default</string>
 </resources>

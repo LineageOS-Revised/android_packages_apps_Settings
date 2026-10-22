@@ -87,6 +87,14 @@ public class StatusBarSettings extends DashboardFragment implements
         enabled = getDeviceConfig(CAMERA_MIC_INDICATOR_KEY);
         mCameraMicIndicator.setChecked(enabled);
         mCameraMicIndicator.setOnPreferenceChangeListener(this);
+
+        findPreference("status_bar_padding_reset").setOnPreferenceClickListener(p -> {
+            for (String key : new String[] {"status_bar_padding_left",
+                    "status_bar_padding_right", "status_bar_padding_top"}) {
+                ((StatusBarPaddingPreference) findPreference(key)).reset();
+            }
+            return true;
+        });
     }
 
     @Override
