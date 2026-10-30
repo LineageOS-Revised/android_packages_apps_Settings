@@ -64,4 +64,8 @@
 
     <!-- sysfs node used to control bypass charging. -->
     <string name="config_bypassChargeSysfsPath" translatable="false">/sys/class/oplus_chg/common/plc</string>
+
+    <!-- Packages that can never be cloned or sandboxed. -->
+    <string-array name="config_cloneable_apps_blocklist" translatable="false">
+    </string-array>
 </resources>
