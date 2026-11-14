@@ -35,7 +35,7 @@ public class PerAppRefreshRatePreferenceController extends BasePreferenceControl
 
     @Override
     public int getAvailabilityStatus() {
-        if (!showPeakRefreshRate() && !showMinRefreshRate()) {
+        if (!showPeakRefreshRate() && !showMinRefreshRate() && !showSmoothDisplay()) {
             return UNSUPPORTED_ON_DEVICE;
         }
         return PerAppRefreshRateUtils.getSupportedRefreshRates(mContext).size() > 1
@@ -44,6 +44,10 @@ public class PerAppRefreshRatePreferenceController extends BasePreferenceControl
 
     private boolean showPeakRefreshRate() {
         return mContext.getResources().getBoolean(R.bool.config_show_peak_refresh_rate_switch);
+    }
+
+    private boolean showSmoothDisplay() {
+        return mContext.getResources().getBoolean(R.bool.config_show_smooth_display);
     }
 
     private boolean showMinRefreshRate() {
