@@ -62,6 +62,7 @@ import android.os.IBinder;
 import android.os.IUserManager;
 import android.os.RemoteException;
 import android.os.ServiceManager;
+import android.os.SystemProperties;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.preference.PreferenceFrameLayout;
@@ -282,6 +283,7 @@ public class ManageApplications extends InstrumentedFragment
     public static final int LIST_TYPE_NOTIFICATION_EXCLUDE_SUMMARIZATION = 21;
     public static final int LIST_TYPE_NOTIFICATION_EXCLUDE_CLASSIFICATION = 22;
     public static final int LIST_TYPE_SANDBOXED_APPS = 1000;
+    private static final String PROP_SANDBOX_MEDIA_SHARED = "persist.sys.sandbox_media_shared";
 
     // List types that should show instant apps.
     public static final Set<Integer> LIST_TYPES_WITH_INSTANT = new ArraySet<>(Arrays.asList(
@@ -924,6 +926,9 @@ public class ManageApplications extends InstrumentedFragment
         mOptionsMenu.findItem(R.id.resume_sandbox)
                 .setVisible(!sandboxUserIds.isEmpty() && sandboxPaused);
         mOptionsMenu.findItem(R.id.delete_sandbox).setVisible(!sandboxUserIds.isEmpty());
+        mOptionsMenu.findItem(R.id.sandbox_media_sharing)
+                .setVisible(mListType == LIST_TYPE_SANDBOXED_APPS && userManager.isMainUser())
+                .setChecked(SystemProperties.getBoolean(PROP_SANDBOX_MEDIA_SHARED, false));
     }
 
     @Override
@@ -1002,6 +1007,10 @@ public class ManageApplications extends InstrumentedFragment
                         getContext().getString(R.string.delete_sandbox_failure),
                         Toast.LENGTH_LONG).show();
             }
+        } else if (i == R.id.sandbox_media_sharing) {
+            SystemProperties.set(PROP_SANDBOX_MEDIA_SHARED, String.valueOf(!item.isChecked()));
+            Toast.makeText(getContext(), R.string.sandbox_media_sharing_summary,
+                    Toast.LENGTH_SHORT).show();
         } else {// Handle the home button
             return false;
         }
