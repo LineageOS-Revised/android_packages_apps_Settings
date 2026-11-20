@@ -951,4 +951,7 @@
     <string name="resume_sandbox">Resume sandbox</string>
     <string name="delete_sandbox">Delete sandbox</string>
     <string name="delete_sandbox_failure">Deleting sandbox failed</string>
+
+    <string name="sandbox_media_sharing_title">Share media with sandbox</string>
+    <string name="sandbox_media_sharing_summary">Sandboxed apps use your photos, videos and files. Takes effect after restart.</string>
 </resources>
