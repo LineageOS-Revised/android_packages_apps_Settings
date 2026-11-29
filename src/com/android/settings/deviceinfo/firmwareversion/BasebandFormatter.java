@@ -16,8 +16,12 @@
 
 package com.android.settings.deviceinfo.firmwareversion;
 
+import android.os.SystemProperties;
+
 public class BasebandFormatter {
     public static String getFormattedBaseband(String baseband){
+        String mpss = SystemProperties.get("ro.vendor.mpss.version");
+        if (!mpss.isEmpty()) return mpss;
         if (baseband.contains(",")) {
             String[] splitBaseband = baseband.split(",");
             if (splitBaseband.length > 1 && splitBaseband[0].equals(splitBaseband[1])) {
