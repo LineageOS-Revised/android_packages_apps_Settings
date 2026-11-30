@@ -973,4 +973,22 @@
     <!-- Ignore window secure -->
     <string name="ignore_window_secure_title">Ignore window secure flags</string>
     <string name="ignore_window_secure_summary">Remove screenshot and screenrecord limits for all apps. This can be convenient in some cases but may lead to privacy leaks.</string>
+
+    <!-- Edge lighting -->
+    <string name="edge_light_title">Edge lighting</string>
+    <string name="edge_light_enable_title">Use edge lighting</string>
+    <string name="edge_light_summary">Light up the screen edges when a notification wakes the screen</string>
+    <string name="edge_light_color_title">Color</string>
+    <string name="edge_light_color_accent">Accent</string>
+    <string name="edge_light_color_red">Red</string>
+    <string name="edge_light_color_orange">Orange</string>
+    <string name="edge_light_color_yellow">Yellow</string>
+    <string name="edge_light_color_green">Green</string>
+    <string name="edge_light_color_cyan">Cyan</string>
+    <string name="edge_light_color_blue">Blue</string>
+    <string name="edge_light_color_purple">Purple</string>
+    <string name="edge_light_color_pink">Pink</string>
+    <string name="edge_light_color_white">White</string>
+    <string name="edge_light_thickness_title">Thickness</string>
+    <string name="edge_light_speed_title">Speed</string>
 </resources>

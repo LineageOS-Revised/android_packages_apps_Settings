@@ -248,6 +248,42 @@
 
     </PreferenceCategory>
 
+    <PreferenceCategory
+        android:key="edge_light_category"
+        android:title="@string/edge_light_title">
+
+        <com.yasp.settings.preferences.SecureSettingSwitchPreference
+            android:key="doze_edge_light"
+            android:title="@string/edge_light_enable_title"
+            android:summary="@string/edge_light_summary"
+            android:defaultValue="false" />
+
+        <com.yasp.settings.preferences.SecureSettingListPreference
+            android:key="doze_edge_light_color"
+            android:dependency="doze_edge_light"
+            android:title="@string/edge_light_color_title"
+            android:summary="%s"
+            android:entries="@array/edge_light_color_entries"
+            android:entryValues="@array/edge_light_color_values"
+            android:defaultValue="0" />
+
+        <com.yasp.settings.preferences.SecureSettingSeekBarPreference
+            android:key="doze_edge_light_thickness"
+            android:dependency="doze_edge_light"
+            android:title="@string/edge_light_thickness_title"
+            android:max="24"
+            android:min="4"
+            android:defaultValue="12" />
+
+        <com.yasp.settings.preferences.SecureSettingSeekBarPreference
+            android:key="doze_edge_light_speed"
+            android:dependency="doze_edge_light"
+            android:title="@string/edge_light_speed_title"
+            android:max="6"
+            android:min="1"
+            android:defaultValue="3" />
+    </PreferenceCategory>
+
     <!-- Work profile settings are at the bottom with high order value to avoid users thinking that
          any of the above settings (including dynamic) are specific to the work profile. -->
     <PreferenceCategory
