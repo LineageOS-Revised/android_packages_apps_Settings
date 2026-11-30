@@ -77,4 +77,9 @@
         android:title="@string/sandbox_media_sharing_title"
         android:checkable="true"
         android:showAsAction="never" />
+    <item
+        android:id="@+id/profile_shared_keyboard"
+        android:title="@string/profile_shared_keyboard_title"
+        android:checkable="true"
+        android:showAsAction="never" />
 </menu>

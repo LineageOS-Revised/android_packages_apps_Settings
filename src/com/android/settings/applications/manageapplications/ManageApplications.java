@@ -284,6 +284,7 @@ public class ManageApplications extends InstrumentedFragment
     public static final int LIST_TYPE_NOTIFICATION_EXCLUDE_CLASSIFICATION = 22;
     public static final int LIST_TYPE_SANDBOXED_APPS = 1000;
     private static final String PROP_SANDBOX_MEDIA_SHARED = "persist.sys.sandbox_media_shared";
+    private static final String PROP_PROFILE_SHARED_IME = "persist.sys.profile_shared_ime";
 
     // List types that should show instant apps.
     public static final Set<Integer> LIST_TYPES_WITH_INSTANT = new ArraySet<>(Arrays.asList(
@@ -931,6 +932,10 @@ public class ManageApplications extends InstrumentedFragment
         mOptionsMenu.findItem(R.id.sandbox_media_sharing)
                 .setVisible(mListType == LIST_TYPE_SANDBOXED_APPS && userManager.isMainUser())
                 .setChecked(SystemProperties.getBoolean(PROP_SANDBOX_MEDIA_SHARED, false));
+        mOptionsMenu.findItem(R.id.profile_shared_keyboard)
+                .setVisible((mListType == LIST_TYPE_SANDBOXED_APPS
+                        || mListType == LIST_TYPE_CLONED_APPS) && userManager.isMainUser())
+                .setChecked(SystemProperties.getBoolean(PROP_PROFILE_SHARED_IME, true));
     }
 
     @Override
@@ -1009,6 +1014,8 @@ public class ManageApplications extends InstrumentedFragment
                         getContext().getString(R.string.delete_sandbox_failure),
                         Toast.LENGTH_LONG).show();
             }
+        } else if (i == R.id.profile_shared_keyboard) {
+            SystemProperties.set(PROP_PROFILE_SHARED_IME, String.valueOf(!item.isChecked()));
         } else if (i == R.id.sandbox_media_sharing) {
             SystemProperties.set(PROP_SANDBOX_MEDIA_SHARED, String.valueOf(!item.isChecked()));
             Toast.makeText(getContext(), R.string.sandbox_media_sharing_summary,

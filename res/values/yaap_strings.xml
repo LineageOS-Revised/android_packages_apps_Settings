@@ -954,6 +954,7 @@
 
     <string name="sandbox_media_sharing_title">Share media with sandbox</string>
     <string name="sandbox_media_sharing_summary">Sandboxed apps use your photos, videos and files. Takes effect after restart.</string>
+    <string name="profile_shared_keyboard_title">Use main keyboard</string>
 
     <!-- Screenshot -->
     <string name="screenshot_clipboard_title">After capture</string>
