@@ -1002,4 +1002,32 @@
     <string name="data_usage_app_restrict_vpn_summary">Enable usage of VPN data</string>
     <string name="data_usage_app_restrict_wifi">Wi\u2011Fi data</string>
     <string name="data_usage_app_restrict_wifi_summary">Enable usage of Wi\u2011Fi data</string>
+
+    <!-- Dynamic Island -->
+    <string name="status_bar_dynamic_island_title">Dynamic island</string>
+    <string name="status_bar_dynamic_island_summary">Configure the island and choose which features can appear</string>
+    <string name="dynamic_island_intro">Turn on Dynamic island and choose the features you want in the centered chip.</string>
+    <string name="dynamic_island_features_title">Features</string>
+    <string name="dynamic_island_media_controls_title">Media controls</string>
+    <string name="dynamic_island_media_controls_summary">Show playback controls and artwork in the island</string>
+    <string name="dynamic_island_screen_recording_title">Screen recording</string>
+    <string name="dynamic_island_screen_recording_summary">Show the recording timer and controls in the island</string>
+    <string name="dynamic_island_alarms_title">Alarms</string>
+    <string name="dynamic_island_alarms_summary">Show your next alarm or active alarm notification in the island</string>
+    <string name="dynamic_island_flashlight_title">Flashlight</string>
+    <string name="dynamic_island_flashlight_summary">Show flashlight status in the island when it is enabled</string>
+    <string name="dynamic_island_stopwatch_title">Stopwatch</string>
+    <string name="dynamic_island_stopwatch_summary">Show stopwatch progress and controls in the island</string>
+    <string name="dynamic_island_live_scores_title">Live scores</string>
+    <string name="dynamic_island_live_scores_summary">Show live match scores from sports app notifications (Google, ESPN, FotMob, OneFootball, SofaScore, Cricbuzz and more). Turn on live match notifications in the sports app.</string>
+    <string name="dynamic_island_delivery_title">Delivery tracking</string>
+    <string name="dynamic_island_delivery_summary">Show order status and arrival time from Swiggy, Zomato, Blinkit, Zepto and other delivery apps</string>
+    <string name="dynamic_island_transfers_title">Download and upload progress</string>
+    <string name="dynamic_island_transfers_summary">Show progress of downloads, uploads and app installs from any app</string>
+    <string name="dynamic_island_system_monitor_title">System monitor</string>
+    <string name="dynamic_island_system_monitor_summary">Show CPU, memory, GPU, battery and top processes in the island. Open it from the System monitor quick settings tile</string>
+    <string name="dynamic_island_live_updates_title">Live Updates</string>
+    <string name="dynamic_island_live_updates_summary">Show apps\' Live Updates, like sports scores, rides and navigation, in the island instead of a status bar chip</string>
+    <string name="dynamic_island_lyrics_title">Show lyrics</string>
+    <string name="dynamic_island_lyrics_summary">Show lyrics for supported apps in a card below the music card in the island</string>
 </resources>
