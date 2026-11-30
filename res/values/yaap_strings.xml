@@ -954,4 +954,12 @@
 
     <string name="sandbox_media_sharing_title">Share media with sandbox</string>
     <string name="sandbox_media_sharing_summary">Sandboxed apps use your photos, videos and files. Takes effect after restart.</string>
+
+    <!-- Screenshot -->
+    <string name="screenshot_clipboard_title">After capture</string>
+    <string name="screenshot_clipboard_save">Save to storage</string>
+    <string name="screenshot_clipboard_save_and_copy">Save and copy to clipboard</string>
+    <string name="screenshot_clipboard_copy_only">Copy to clipboard only</string>
+    <string name="hide_status_bar_in_screenshot_title">Hide status bar in screenshots</string>
+    <string name="hide_status_bar_in_screenshot_summary">Hide status bar content from full screenshots</string>
 </resources>

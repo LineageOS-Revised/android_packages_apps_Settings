@@ -62,6 +62,20 @@
         android:defaultValue="true"
         settings:keywords="@string/keywords_gesture" />
 
+    <com.yasp.settings.preferences.SystemSettingIntListPreference
+        android:key="screenshot_clipboard_only"
+        android:title="@string/screenshot_clipboard_title"
+        android:summary="%s"
+        android:entries="@array/screenshot_clipboard_entries"
+        android:entryValues="@array/screenshot_clipboard_values"
+        android:defaultValue="0" />
+
+    <com.yasp.settings.preferences.SystemSettingSwitchPreference
+        android:key="hide_status_bar_in_screenshot"
+        android:title="@string/hide_status_bar_in_screenshot_title"
+        android:summary="@string/hide_status_bar_in_screenshot_summary"
+        android:defaultValue="false" />
+
     <com.yasp.settings.preferences.SecureSettingSwitchPreference
         android:key="volume_up_down_mute_gesture"
         android:title="@string/volume_up_down_mute_gesture"
