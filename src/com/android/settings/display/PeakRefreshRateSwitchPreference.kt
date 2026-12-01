@@ -85,6 +85,7 @@ class PeakRefreshRateSwitchPreference :
 
     override fun isAvailable(context: Context) =
         context.resources.getBoolean(R.bool.config_show_smooth_display) &&
+            !context.resources.getBoolean(R.bool.config_show_peak_refresh_rate_switch) &&
             context.peakRefreshRate > DEFAULT_REFRESH_RATE
 
     override fun getSummary(context: Context): CharSequence? =

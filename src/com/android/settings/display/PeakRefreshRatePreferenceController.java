@@ -88,7 +88,8 @@ public class PeakRefreshRatePreferenceController extends TogglePreferenceControl
 
     @Override
     public int getAvailabilityStatus() {
-        if (mContext.getResources().getBoolean(R.bool.config_show_smooth_display)) {
+        if (mContext.getResources().getBoolean(R.bool.config_show_smooth_display)
+                && !mContext.getResources().getBoolean(R.bool.config_show_peak_refresh_rate_switch)) {
             return mPeakRefreshRate > DEFAULT_REFRESH_RATE ? AVAILABLE : UNSUPPORTED_ON_DEVICE;
         } else {
             return UNSUPPORTED_ON_DEVICE;
